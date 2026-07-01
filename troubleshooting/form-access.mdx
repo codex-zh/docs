@@ -1,0 +1,62 @@
+---
+title: "Fix Form Access, Data Export & QR Code Issues in ChurchOS"
+sidebarTitle: "Form Access"
+description: "Resolve Smart Forms issues in ChurchOS — users unable to view responses, export data, or render QR codes — with this step-by-step guide."
+---
+
+This guide walks you through resolving the most common Smart Forms problems in ChurchOS. Use it when users or form creators report difficulties viewing form responses, exporting data, or generating and rendering QR codes for their forms. Follow each step in order before escalating.
+
+<Steps>
+  <Step title="Verify Campus Connection (Cross-Check Both Ends)">
+    Confirm the correct campus is active on **both** the support agent's side and the user's side.
+
+    - **Your End:** Look at the top right of your ChurchOS dashboard and confirm you are toggled to the correct campus (e.g., **Zoe Household ATL**).
+    - **User's End:** Instruct the affected user to confirm they are also logged into the correct campus network.
+
+    <Frame caption="Campus toggle location on dashboard">
+      ![Campus toggle](/images/campusToggle.png)
+    </Frame>
+  </Step>
+
+  <Step title="Perform a Hard Refresh">
+    <Note>
+      Cached browser data can prevent forms and metrics from loading properly.
+    </Note>
+
+    - **Windows:** Press `Ctrl + F5` (or `Ctrl + Shift + R`)
+    - **Mac:** Press `Cmd + Shift + R` (or hold Shift and click the browser's Refresh button)
+  </Step>
+
+  <Step title="Check Form Visibility and Link Integrity">
+    - Locate the form on the **Smart Forms** dashboard.
+    - Check the visibility toggle — if set to **Private**, toggle it to **Public**.
+    - Open the public form link in a new **incognito window** to confirm it loads correctly.
+    - Copy the verified live link and send it directly to the user.
+
+    <Frame caption="Smart Forms dashboard with visibility toggle highlighted">
+      ![Smart Forms dashboard](/images/smartForms.png)
+    </Frame>
+  </Step>
+
+  <Step title="Validate Response Data Availability">
+    <Note>
+      Only needed if the user is reporting missing data or export errors.
+    </Note>
+
+    - Click the **View Responses** button (purple icon with response count) on the form's card.
+    - Verify that the data logs load successfully on your screen.
+    - Reach out to the user to clarify which data fields or entries they expect to see.
+
+    <Frame caption="View Responses button on form card">
+      ![View Responses button](/images/viewResponses.png)
+    </Frame>
+  </Step>
+</Steps>
+
+---
+
+## Escalation
+
+<Warning>
+  If you complete all steps above and **still replicate the exact same issue on your end** (responses fail to load, export throws an error, or QR codes break globally), escalate directly to **Adele**.
+</Warning>

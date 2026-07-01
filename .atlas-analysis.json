@@ -1,0 +1,46 @@
+{
+  "projectType": "saas",
+  "projectName": "ChurchOS IT Support Guide",
+  "projectDescription": "Step-by-step troubleshooting and how-to documentation for Zoe Household IT staff managing ChurchOS across all campuses.",
+  "theme": "almond",
+  "primaryColor": "#54545c",
+  "lightColor": null,
+  "darkColor": null,
+  "navigation": {
+    "groups": [
+      {
+        "group": "Overview",
+        "pages": ["introduction"]
+      },
+      {
+        "group": "Troubleshooting",
+        "pages": [
+          "troubleshooting/form-access",
+          "troubleshooting/admin-access",
+          "troubleshooting/roles-permissions"
+        ]
+      },
+      {
+        "group": "How-To Guides",
+        "pages": [
+          "how-to/campus-admins",
+          "how-to/live-occupancy"
+        ]
+      }
+    ]
+  },
+  "keyFeatures": [
+    "Form access, data export & QR code troubleshooting",
+    "Admin account restoration and re-activation",
+    "Roles and permissions management with granular overrides",
+    "Campus admin provisioning and multi-campus access",
+    "Sunday morning live occupancy pre-service testing"
+  ],
+  "publicApiSurface": [
+    "Smart Forms — form visibility toggle, response viewing, data export",
+    "Member Management — Invite Admin / Invite Member workflows",
+    "Roles & Permissions — role assignment and capability overrides",
+    "Campus Management — User Assignments tab, campus network provisioning",
+    "Facilities / Live Occupancy — seating layout test and reset"
+  ]
+}

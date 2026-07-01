@@ -1,0 +1,49 @@
+---
+title: "Sunday Morning Live Occupancy Pre-Service Checklist"
+sidebarTitle: "Live Occupancy"
+description: "Run the ChurchOS Live Occupancy system test every Sunday before service to ensure ushers can track seating accurately from the start."
+---
+
+This guide is a mandatory pre-service checklist you run every Sunday morning before the congregation arrives. As an IT Support staff member, you use it to verify that the Live Occupancy system in ChurchOS is fully operational — confirming that ushers can accurately track real-time seating from the moment service begins, without errors or stale test data in the layout.
+
+<Steps>
+  <Step title="Navigate to the Active Service Layout">
+    On the left-hand navigation menu, click **Facilities** (or Facilities Management). Select **Live Occupancy** from the submenu, then use the **calendar picker** to select today's date. Click on the scheduled **Sunday Service** block to open its active seating map.
+
+    <Frame caption="Facilities > Live Occupancy calendar view">
+      ![Live Occupancy calendar](/images/occupancyCalendar.png)
+    </Frame>
+  </Step>
+
+  <Step title="Run the Seating Simulation Test">
+    Select a few sample seating sections on the layout diagram. Click on individual seats and temporarily assign them as **occupied** (Male or Female). Monitor carefully to ensure seats update visually and that no system errors appear.
+
+    <Frame caption="Seating layout with test seats filled">
+      ![Seating simulation test](/images/occupancyTest.png)
+    </Frame>
+  </Step>
+
+  <Step title="Reset the Layout for Service — CRITICAL">
+    <Warning>
+      This step is mandatory. Leaving test seats marked as occupied will cause incorrect seating counts during the live service.
+    </Warning>
+
+    Click on **each test seat again** to clear and disable the occupied status. Confirm the layout is fully reset to its **default empty state**, then exit the Live Occupancy view.
+
+    <Frame caption="Fully cleared seating layout">
+      ![Reset seating layout](/images/occupancyClear.png)
+    </Frame>
+  </Step>
+</Steps>
+
+---
+
+## Escalation
+
+<Warning>
+  **Urgent — Sunday Morning**  
+  If any error persists after a hard refresh and a second test run:
+  1. Drop an immediate notification in the **IT Support group chat**.
+  2. Contact **Adele or Mr. Seyi** directly.
+  3. Resolve before the congregation arrives.
+</Warning>

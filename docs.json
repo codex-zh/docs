@@ -1,0 +1,52 @@
+{
+  "$schema": "https://mintlify.com/docs.json",
+  "theme": "almond",
+  "name": "ChurchOS Support Guide",
+  "colors": {
+    "primary": "#54545c"
+  },
+  "favicon": "https://icons.duckduckgo.com/ip3/starter.mintlify.com.ico",
+  "logo": {
+    "light": "https://media.brand.dev/99d23bb0-7527-48e5-b2c1-71011df3a4d8.svg",
+    "dark": "https://media.brand.dev/99d23bb0-7527-48e5-b2c1-71011df3a4d8.svg"
+  },
+  "navigation": {
+    "groups": [
+      {
+        "group": "Overview",
+        "pages": ["introduction"]
+      },
+      {
+        "group": "Troubleshooting",
+        "pages": [
+          "troubleshooting/form-access",
+          "troubleshooting/admin-access",
+          "troubleshooting/roles-permissions"
+        ]
+      },
+      {
+        "group": "How-To Guides",
+        "pages": [
+          "how-to/campus-admins",
+          "how-to/live-occupancy"
+        ]
+      }
+    ]
+  },
+  "navbar": {
+    "links": [
+      {
+        "label": "IT Support Chat",
+        "href": "https://wa.me/14049347824"
+      }
+    ],
+    "primary": {
+      "type": "button",
+      "label": "Escalate to Adele",
+      "href": "mailto:codex@zoehousehold.org"
+    }
+  },
+  "footer": {
+    "text": "Zoe Household Global · IT Department · ChurchOS Support Guide"
+  }
+}

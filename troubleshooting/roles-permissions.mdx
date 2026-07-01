@@ -1,0 +1,62 @@
+---
+title: "Manage Roles & Permissions for ChurchOS Users Effectively"
+sidebarTitle: "Roles & Permissions"
+description: "Update user roles and grant granular capability overrides in ChurchOS to fix dashboard access issues and assign the right permission level."
+---
+
+This guide covers how to update roles and manage permissions for users who cannot access specific ChurchOS dashboard capabilities. Use it when a user needs their overall role upgraded to a different baseline access level, or when they need a specific capability exception — for example, an usher who needs access to view and create rideshares. Both methods are covered in the steps below.
+
+<Steps>
+  <Step title="Navigate to Roles & Permissions">
+    - Click the **Settings (gear) icon** at the top right of the dashboard header.
+    - Select **Roles and Permissions** from the settings menu.
+
+    <Frame caption="Settings gear icon location">
+      ![Roles and permissions settings](/images/rolesSettings.png)
+    </Frame>
+  </Step>
+
+  <Step title="Update an Overall Role (Standard Method)">
+    <Note>
+      Use this when the user needs a completely different **baseline level of access**.
+    </Note>
+
+    - Click the **Roles** tab to view the existing role hierarchy.
+    - Click the **Users** tab to open the user registry.
+    - Search for the affected user by name or email address.
+    - Select the user and assign the necessary baseline role.
+
+    > This automatically grants all default permissions linked to that role.
+
+    <Frame caption="Roles and Users tabs">
+      ![Roles and users tabs](/images/rolesTabs.png)
+    </Frame>
+  </Step>
+
+  <Step title="Grant Granular Exceptions (Specific Capability Overrides)">
+    <Note>
+      Use this when a user has the **correct role** but is missing one specific function.
+    </Note>
+
+    - Locate the user in the directory and click **Manage Permissions**.
+    - Manually **toggle on** the specific capability they need (e.g., View and Create Rideshare).
+
+    <Frame caption="Manage Permissions toggle panel">
+      ![Manage permissions panel](/images/managePerms.png)
+    </Frame>
+  </Step>
+
+  <Step title="Save and Commit Changes">
+    - Scroll to the bottom of the permission pane and click **Save Changes**.
+    - Inform the user their permissions have been updated.
+    - Instruct them to perform a **Hard Refresh** (`Ctrl + F5` on Windows / `Cmd + Shift + R` on Mac) for changes to take effect immediately.
+  </Step>
+</Steps>
+
+---
+
+## Escalation
+
+<Warning>
+  If a user's permissions **still fail to update** after a hard refresh, or if you encounter an error when saving role modifications, escalate directly to **Adele**.
+</Warning>
